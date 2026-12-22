@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Got is a human-friendly and powerful HTTP request library for Node.js with support for streams, retries, and pagination.
+Got is a human‑friendly and powerful HTTP request library for Node.js, offering features such as streaming support, automatic retries, pagination handling, cookie management, and advanced timeout control. It simplifies making HTTP calls with a clean API, works in both CommonJS and ESM environments, and includes built‑in support for proxies, redirects, and request/response hooks, making it suitable for a wide range of applications from simple scripts to complex services.
 
-**Areas:** Clients · HTTP Client · Node.js
+**Areas:** Clients · HTTP Client · Node.js · HTTP · Request · Library
 
 ## Got on APIs.io
 
@@ -109,16 +109,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 10.2** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 10.9** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 39.3 |
+| Discoverability | 46.4 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 13.2 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 26.2 |
-| Access clarity | 7.9 |
+| Access clarity | 8.5 |
 
 **Agent readiness 0.6** — human-only
 
@@ -143,6 +143,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
